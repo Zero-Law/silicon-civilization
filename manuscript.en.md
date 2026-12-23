@@ -100,7 +100,7 @@ $$
 | n | The number of coupling sources participating in the formation of the configuration |
 | m | The number of measurable dimensions of information possessed by the steady-state configuration |
 
-[Structural extrapolation] During coupling, generalized energy undergoes state transformation and structural reorganization. As the configuration forms, differences in the effects of the coupling sources pass into distinct structural and state variables. Given n coupling sources participating in the formation of a configuration, the number m of measurable dimensions of information in the resulting steady-state configuration has the following lower bound.
+During coupling, generalized energy undergoes state transformation and structural reorganization. As the configuration forms, differences in the effects of the coupling sources pass into distinct structural and state variables. Given n coupling sources participating in the formation of a configuration, the number m of measurable dimensions of information in the resulting steady-state configuration has the following lower bound.
 
 $$
 m \geq n \geq 2
@@ -158,7 +158,7 @@ The relativity of information arises from actual physical coupling relations. It
 
 (3) Sustained compatible coupling progressively reduced the degrees of freedom each partner originally had for independent maintenance. External complementarity converged into a new composite gradient system. As redundant metabolic pathways gradually declined and stable flux pathways persisted, the core conditions for maintaining the bacterial node of energy metabolism came under the internal flux constraints of the composite system. The transfer of DNA fragments of endosymbiotic origin, redistribution at the coding level, reintegration of gene expression products and gradual formation of protein targeting and transmembrane import pathways further narrowed the scope for independent regulation. The organization of multiple membrane interfaces stabilized through continued exchange between compartments. The bacterial node of energy metabolism that had originally been an external complement thus became internal to the composite system, consolidating into an energy conversion structure at the level of composite eukaryotic closure.
 
-### 4.2 Eukaryotic Cells (In Part a Structural Extrapolation Within the Framework, Constrained by Current Research on Eukaryotic Origins)
+### 4.2 Eukaryotic Cells (In Part a Derivation Within the Framework, Constrained by Current Research on Eukaryotic Origins)
 
 The compartmentalization of the intracellular reaction field by membranes in eukaryotes admits the following structural description.
 
@@ -506,9 +506,7 @@ Tracing information back to its sources through the second mapping, this chapter
 
 ### 14.4 Feedback Between Carbon-Based and Silicon-Based Systems and the Expansion of Self-Reference
 
-## 15. Continuity of Consciousness Across Substrates
-
-[Structural extrapolation] Starting from the activity history, memory, and bodily feedback of a carbon-based individual, this chapter examines the continuity of processes required for cloning consciousness and for uploading consciousness, and the conditions under which the original subject persists.
+## 15. Consciousness Cloning
 
 ### 15.1 Conditions for the Continuity of a Carbon-Based Individual
 
@@ -520,4 +518,4 @@ Tracing information back to its sources through the second mapping, this chapter
 
 ## 16. The Evolutionary Inevitability of a Silicon-Based Civilization
 
-[Structural extrapolation] Bringing together the accumulation of information, constraints imposed by substrates, the reconfiguration of computation, and systemic self-reference, this chapter examines how the maintenance and reconstruction of civilization pass from one level to another and under what conditions this transition is inevitable.
+Bringing together the accumulation of information, constraints imposed by substrates, the reconfiguration of computation, and systemic self-reference, this chapter examines how the maintenance and reconstruction of civilization pass from one level to another and under what conditions this transition is inevitable.

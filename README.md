@@ -41,7 +41,5 @@ This paper develops a unified framework and model of evolution. By mapping evolu
 | [十二、演化的认知与可建模性](https://zero-law.github.io/silicon-civilization/#ch-12) | [12. Understanding Evolution and the Possibility of Modeling It](https://zero-law.github.io/silicon-civilization/en.html#ch-12) |
 | [十三、硅基计算与大模型的建模机制](https://zero-law.github.io/silicon-civilization/#ch-13) | [13. Silicon-Based Computation and Modeling Mechanisms in Large Models](https://zero-law.github.io/silicon-civilization/en.html#ch-13) |
 | [十四、信息全模重构](https://zero-law.github.io/silicon-civilization/#ch-14) | [14. Reconstruction of Information Across All Modalities](https://zero-law.github.io/silicon-civilization/en.html#ch-14) |
-| [十五、意识的跨载体延续](https://zero-law.github.io/silicon-civilization/#ch-15) | [15. Continuity of Consciousness Across Substrates](https://zero-law.github.io/silicon-civilization/en.html#ch-15) |
+| [十五、意识克隆](https://zero-law.github.io/silicon-civilization/#ch-15) | [15. Consciousness Cloning](https://zero-law.github.io/silicon-civilization/en.html#ch-15) |
 | [十六、硅基文明的演化必然性](https://zero-law.github.io/silicon-civilization/#ch-16) | [16. The Evolutionary Inevitability of a Silicon-Based Civilization](https://zero-law.github.io/silicon-civilization/en.html#ch-16) |
-
-[知乎原文 · Original publication on Zhihu](https://zhuanlan.zhihu.com/p/2118771837429665853)
