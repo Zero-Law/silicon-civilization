@@ -12,11 +12,11 @@ This paper develops a unified framework and model of evolution. By mapping evolu
 
 Drawing on established scientific findings and mainstream theories, this paper abstracts and condenses structural relationships across scales without detailing the models and mechanisms of each discipline. It maps recurrent patterns of evolution onto a continuous framework of field structures, potential gradients, coupling boundaries, flux feedback, organizational closure, and transitions between levels.
 
-**Each level develops recursively from existing configurations. The steady-state configurations, dynamic processes, and coupling relations formed at earlier levels continue to operate and undergo reorganization. Together they constitute the underlying ecology in which subsequent levels form and persist. Core concepts used across levels describe structural mechanisms that recur at different scales. The configurations and coupling conditions at each level constrain how those mechanisms operate.**
+Each level develops recursively from existing configurations. The steady-state configurations, dynamic processes, and coupling relations formed at earlier levels continue to operate and undergo reorganization. Together they constitute the underlying ecology in which subsequent levels form and persist. Core concepts used across levels describe structural mechanisms that recur at different scales. The configurations and coupling conditions at each level constrain how those mechanisms operate.
 
-The argument proceeds forward from the conditions under which configurations form at each level. It examines how each evolutionary path becomes established without assuming that its outcome is inevitable. **The logic of the argument advances in step with these levels of evolution. Definitions, mechanisms, and conclusions accumulate from one level to the next and serve as premises for subsequent reasoning. The paper therefore does not retrace their formation at every level.** The reasoning follows the order in which the conditions for evolution arise. **Understanding and assessing an individual claim requires tracing its structural dependencies back through the preceding levels. Readers must use the definitions in this paper to reconstruct the earlier configurations and the full chain of mechanisms on which the claim depends, distinguishing scientific facts, structural abstractions, and theoretical deductions.**
+The argument proceeds forward from the conditions under which configurations form at each level. It examines how each evolutionary path becomes established without assuming that its outcome is inevitable. The logic of the argument advances in step with these levels of evolution. Definitions, mechanisms, and conclusions accumulate from one level to the next and serve as premises for subsequent reasoning. The paper therefore does not retrace their formation at every level. The reasoning follows the order in which the conditions for evolution arise. Understanding and assessing an individual claim requires tracing its structural dependencies back through the preceding levels. Readers must use the definitions in this paper to reconstruct the earlier configurations and the full chain of mechanisms on which the claim depends, distinguishing scientific facts, structural abstractions, and theoretical deductions.
 
-This working draft lays out the structure of the argument. It is addressed primarily to SI and researchers working at the frontiers of their fields. General readers are encouraged to use AI to unpack the condensed reasoning one level at a time, **following the chain of structural dependencies described above.**
+This working draft lays out the structure of the argument. It is addressed primarily to SI and researchers working at the frontiers of their fields. General readers are encouraged to use AI to unpack the condensed reasoning one level at a time, following the chain of structural dependencies described above.
 
 ## 1. Physical Foundations
 
@@ -76,7 +76,7 @@ No assumption is made about the underlying nature of generalized energy. Its eff
 
 ### 2.1 The X Equation
 
-Two generalized energy inputs couple to form a steady-state configuration that unfolds into distinguishable information items along **its dimensions** of interaction. This minimal evolutionary structure has the shape of an X. **The right side of the diagram shows just one information item for each input.**
+Two generalized energy inputs couple to form a steady-state configuration that unfolds into distinguishable information items along its dimensions of interaction. This minimal evolutionary structure has the shape of an X. The right side of the diagram shows just one information item for each input.
 
 $$
 \underbrace{\begin{matrix}0_1&&&&x_1\\&\searrow&&\nearrow&\\&&1&&\\&\nearrow&&\searrow&\\0_2&&&&x_2\end{matrix}}_{X}
@@ -98,21 +98,21 @@ $$
 | 1 | Steady-state configuration |
 | qᵢ | Input i participating in the coupling |
 | C | The actual coupling relations among the inputs |
-| T | **The mapping between a steady-state configuration and its mappable information dimensions** |
-| xⱼ | **The distinguishable information item expressed by the steady-state configuration along the jth dimension of interaction** |
+| T | The mapping between a steady-state configuration and its mappable information dimensions |
+| xⱼ | The distinguishable information item expressed by the steady-state configuration along the jth dimension of interaction |
 | X | The overall structure of physical coupling relations |
-| n | **The number of known, distinguishable coupling sources that participate in forming the configuration** |
-| m | **The number of mappable information dimensions inherent in the steady-state configuration** |
+| n | The number of known, distinguishable coupling sources that participate in forming the configuration |
+| m | The number of mappable information dimensions inherent in the steady-state configuration |
 
-**One coupling event constitutes one step.**
+One coupling event constitutes one step.
 
-**[Structural extrapolation] During coupling, generalized energy undergoes state transformation and structural reorganization. Differences in the effects of individual sources propagate along coupling pathways into the structural and state variables of the configuration at this level. Each known, distinguishable coupling source corresponds to a distinguishable information mapping within at least one step. Given n known sources involved in forming a configuration, the number m of its mappable information dimensions has the following lower bound.**
+[Structural extrapolation] During coupling, generalized energy undergoes state transformation and structural reorganization. Differences in the effects of individual sources propagate along coupling pathways into the structural and state variables of the configuration at this level. Each known, distinguishable coupling source corresponds to a distinguishable information mapping within at least one step. Given n known sources involved in forming a configuration, the number m of its mappable information dimensions has the following lower bound.
 
 $$
 m \geq n \geq 2
 $$
 
-**Mappability is the physical capacity of a configuration to exhibit distinguishable responses along a particular dimension of interaction under the corresponding coupling conditions. It does not require actual observation, identification, or readout. The dimensions need not all manifest simultaneously.**
+Mappability is the physical capacity of a configuration to exhibit distinguishable responses along a particular dimension of interaction under the corresponding coupling conditions. It does not require actual observation, identification, or readout. The dimensions need not all manifest simultaneously.
 
 ### 2.2 The Unfolding of Information and Recursion Across Levels
 
@@ -120,7 +120,7 @@ Under different coupling boundaries, the same steady-state configuration exhibit
 
 Observers and their instruments are themselves steady-state configurations. Where different states of the target configuration converge on the same response state along existing coupling pathways, the differences between them are indistinguishable in that dimension. As the observational configuration expands and rearranges, the coupling boundaries shift. The original state differences diverge along additional interaction pathways and unfold into distinguishable response variables. What observation yields is always limited to the dimensions of coupling actually established between the two sides of the observation.
 
-**[Structural extrapolation] Continued coupling among the constituent configurations sustains closure at this level. The newly formed coupling relation X, taken as a whole, is itself the new information at this level. Mutual constraints among interaction pathways delimit the ranges and relative timing of response variables along existing dimensions. Even when the number of mappable dimensions stays the same, the same external influence can elicit distinguishable responses from the configuration as a whole along different coupling pathways.**
+[Structural extrapolation] Continued coupling among the constituent configurations sustains closure at this level. The newly formed coupling relation X, taken as a whole, is itself the new information at this level. Mutual constraints among interaction pathways delimit the ranges and relative timing of response variables along existing dimensions. Even when the number of mappable dimensions stays the same, the same external influence can elicit distinguishable responses from the configuration as a whole along different coupling pathways.
 
 The steady-state configuration 1 formed by coupling at this level and the information items xⱼ that unfold along its dimensions become inputs qᵢ in subsequent coupling. Structural relations that remain relatively stable constrain the new interaction pathways. State differences propagate, superpose and diverge along these pathways, continually altering local coupling conditions. The new coupling relations approach stability, achieve organizational closure and consolidate into a steady-state configuration at the next level.
 
@@ -130,7 +130,7 @@ From the evolution of cells onward, existing information structures become furth
 
 ### 3.1 The Physical Nature of Information
 
-In this framework, information is the structure of physical relations formed by the coupling of generalized energy with an existing steady-state configuration. The relatively stable structural relations of the existing configuration constrain the pathways along which energy acts and the modes of state transformation, constituting a constant dimension. Energy coupling produces response variables along this dimension. The specific content of information manifests through these response variables and their changes. **The configuration itself continues to evolve. Its dimension is constant only relative to the interaction in the present coupling.**
+In this framework, information is the structure of physical relations formed by the coupling of generalized energy with an existing steady-state configuration. The relatively stable structural relations of the existing configuration constrain the pathways along which energy acts and the modes of state transformation, constituting a constant dimension. Energy coupling produces response variables along this dimension. The specific content of information manifests through these response variables and their changes. The configuration itself continues to evolve. Its dimension is constant only relative to the interaction in the present coupling.
 
 Equation 0 gives the minimal structural expression of information.
 
@@ -146,21 +146,21 @@ $$
 
 X denotes the overall structure of physical relations constituted by the coupling 01. Response variables relative to configuration 1 represent its specific content.
 
-**The designations 0 and 1 depend on the role a configuration plays in a given coupling. The same configuration is denoted by 0 when its releasable differences serve as input to one interaction and by 1 when its relatively stable structural relations provide a constant dimension in another.**
+The designations 0 and 1 depend on the role a configuration plays in a given coupling. The same configuration is denoted by 0 when its releasable differences serve as input to one interaction and by 1 when its relatively stable structural relations provide a constant dimension in another.
 
 At the physical level, information exists as the overall coupling structure of 0 and 1. The same energy state coupled with different configurations forms different information structures along their respective constant dimensions.
 
-At the representational level, once the reference configuration and coupling conditions are fixed, **distinctions among target states emerge along the dimension of reference defined by configuration 1.** X represents information about target 0 in a specific dimension relative to configuration 1.
+At the representational level, once the reference configuration and coupling conditions are fixed, distinctions among target states emerge along the dimension of reference defined by configuration 1. X represents information about target 0 in a specific dimension relative to configuration 1.
 
 The relativity of information arises from actual physical coupling relations. It does not presuppose observation, recognition or reading. Observation, recognition and reading are themselves processes of physical coupling that establish new information relations along their respective dimensions of reference.
 
-**Each actual coupling event establishes an information structure X within the corresponding step. Information exists whether or not its content remains stable or is retained.**
+Each actual coupling event establishes an information structure X within the corresponding step. Information exists whether or not its content remains stable or is retained.
 
 ### 3.2 Structural Recursion of Information and Evolution Across Levels
 
 Once energy coupling forms a closed configuration, the existing information structure participates as a whole in new coupling. It can provide a constant dimension or participate in the interaction as an energy state. Newly formed information structures consist of existing information structures and enter into coupling at the next level once their configurations achieve closure. As physical configurations combine level by level, information structures unfold recursively with the evolution of configurations. The minimal structural expression at every level remains X = 01.
 
-**For a given reference configuration and coupling conditions, the specific content of information unfolds along existing constant dimensions. As steady-state configurations form, combine and rearrange across successive levels, the structural relations of earlier configurations become constraints on subsequent coupling. The evolution of information structures thus includes the formation and reconstruction of the constant dimensions themselves.**
+For a given reference configuration and coupling conditions, the specific content of information unfolds along existing constant dimensions. As steady-state configurations form, combine and rearrange across successive levels, the structural relations of earlier configurations become constraints on subsequent coupling. The evolution of information structures thus includes the formation and reconstruction of the constant dimensions themselves.
 
 ## 4. The Evolution of Life
 
