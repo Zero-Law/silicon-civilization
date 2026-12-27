@@ -6,6 +6,8 @@
 
 韩瑞祥 Han Ruixiang · ChatGPT（AI 协作者 / AI collaborator）
 
+欢迎来信交流 / Questions and discussion　[69rjgg@gmail.com](mailto:69rjgg@gmail.com)
+
 V0.1 · 第一至第八章正文及第九至第十六章结构  
 Working draft · Chapters 1–8 and an outline of Chapters 9–16
 
