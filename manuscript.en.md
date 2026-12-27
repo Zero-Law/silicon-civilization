@@ -130,7 +130,7 @@ From the evolution of cells onward, existing information structures become furth
 
 ### 3.1 The Physical Nature of Information
 
-In this framework, information is the structure of physical relations formed by the coupling of generalized energy with an existing steady-state configuration. The relatively stable structural relations of the existing configuration constrain the pathways along which energy acts and the modes of state transformation, constituting a constant dimension. Energy coupling produces response variables along this dimension. The specific content of information manifests through these response variables and their changes.
+In this framework, information is the structure of physical relations formed by the coupling of generalized energy with an existing steady-state configuration. The relatively stable structural relations of the existing configuration constrain the pathways along which energy acts and the modes of state transformation, constituting a constant dimension. Energy coupling produces response variables along this dimension. The specific content of information manifests through these response variables and their changes. **The configuration itself continues to evolve. Its dimension is constant only relative to the interaction in the present coupling.**
 
 Equation 0 gives the minimal structural expression of information.
 
@@ -146,15 +146,21 @@ $$
 
 X denotes the overall structure of physical relations constituted by the coupling 01. Response variables relative to configuration 1 represent its specific content.
 
+**The designations 0 and 1 depend on the role a configuration plays in a given coupling. The same configuration is denoted by 0 when its releasable differences serve as input to one interaction and by 1 when its relatively stable structural relations provide a constant dimension in another.**
+
 At the physical level, information exists as the overall coupling structure of 0 and 1. The same energy state coupled with different configurations forms different information structures along their respective constant dimensions.
 
-At the representational level, once the reference configuration and coupling conditions are fixed, X represents information about target 0 in a specific dimension relative to configuration 1.
+At the representational level, once the reference configuration and coupling conditions are fixed, **distinctions among target states emerge along the dimension of reference defined by configuration 1.** X represents information about target 0 in a specific dimension relative to configuration 1.
+
+The relativity of information arises from actual physical coupling relations. It does not presuppose observation, recognition or reading. Observation, recognition and reading are themselves processes of physical coupling that establish new information relations along their respective dimensions of reference.
+
+**Each actual coupling event establishes an information structure X within the corresponding step. Information exists whether or not its content remains stable or is retained.**
 
 ### 3.2 Structural Recursion of Information and Evolution Across Levels
 
 Once energy coupling forms a closed configuration, the existing information structure participates as a whole in new coupling. It can provide a constant dimension or participate in the interaction as an energy state. Newly formed information structures consist of existing information structures and enter into coupling at the next level once their configurations achieve closure. As physical configurations combine level by level, information structures unfold recursively with the evolution of configurations. The minimal structural expression at every level remains X = 01.
 
-The relativity of information arises from actual physical coupling relations. It does not presuppose observation, recognition or reading. Observation, recognition and reading are themselves processes of physical coupling that establish new information relations along their respective dimensions of reference.
+**For a given reference configuration and coupling conditions, the specific content of information unfolds along existing constant dimensions. As steady-state configurations form, combine and rearrange across successive levels, the structural relations of earlier configurations become constraints on subsequent coupling. The evolution of information structures thus includes the formation and reconstruction of the constant dimensions themselves.**
 
 ## 4. The Evolution of Life
 
