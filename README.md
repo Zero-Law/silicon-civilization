@@ -8,6 +8,8 @@
 
 email: [69rjgg@gmail.com](mailto:69rjgg@gmail.com)
 
+[最新中英双语阶段稿 · Latest bilingual working draft (Zenodo)](https://doi.org/10.5281/zenodo.25704925)
+
 V0.1 · 第一至第八章正文及第九至第十六章结构  
 Working draft · Chapters 1–8 and an outline of Chapters 9–16
 
